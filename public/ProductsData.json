@@ -1,0 +1,391 @@
+[
+  {
+    "product_id": "L001",
+    "product_title": "MacBook Air M1",
+    "product_image": "https://i.ibb.co/1tj3HQpY/ankush-minda-B5x5-Ay-OV3-XA-unsplash.jpg",
+    "category": "Laptops",
+    "price": 999,
+    "description": "Compact and powerful ultrabook with stunning display.",
+    "specification": [
+      "13.4-inch FHD+ Display",
+      "Intel Core i7 13th Gen",
+      "16GB RAM",
+      "512GB SSD"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "L002",
+    "product_title": "Dell",
+    "product_image": "https://i.ibb.co/DDpVpyNT/dell-u-WFFw7le-QNI-unsplash.jpg",
+    "category": "Laptops",
+    "price": 1199,
+    "description": "Premium convertible laptop with powerful performance.",
+    "specification": [
+      "13.5-inch OLED Display",
+      "Intel Core i7",
+      "16GB RAM",
+      "1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "L003",
+    "product_title": "Lenovo ThinkPad X1 Carbon",
+    "product_image": "https://i.ibb.co/08Hxw8z/Screenshot-2026-03-10-at-08-56-32.png",
+    "category": "Laptops",
+    "price": 1299,
+    "description": "Business laptop with legendary durability.",
+    "specification": [
+      "14-inch UHD Display",
+      "Intel Core i7",
+      "16GB RAM",
+      "1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "L004",
+    "product_title": "Asus ZenBook 14",
+    "product_image": "https://i.ibb.co/zH68b9d9/Screenshot-2026-03-10-at-09-00-51.png",
+    "category": "Laptops",
+    "price": 899,
+    "description": "Ultra-slim laptop with powerful battery life.",
+    "specification": [
+      "14-inch FHD Display",
+      "AMD Ryzen 7",
+      "16GB RAM",
+      "512GB SSD"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+
+  {
+    "product_id": "P001",
+    "product_title": "Samsung Galaxy S24 Ultra",
+    "product_image": "https://i.ibb.co/Z1W6B1s0/Screenshot-2026-03-10-at-09-03-44.png",
+    "category": "Phones",
+    "price": 1199,
+    "description": "Flagship Android phone with powerful camera.",
+    "specification": [
+      "6.8-inch AMOLED Display",
+      "Snapdragon 8 Gen 3",
+      "200MP Camera",
+      "5000mAh Battery"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "P002",
+    "product_title": "Google Pixel 8 Pro",
+    "product_image": "https://i.ibb.co/QFQ8X9Bc/Screenshot-2026-03-10-at-09-11-47.png",
+    "category": "Phones",
+    "price": 999,
+    "description": "Google’s AI-powered flagship smartphone.",
+    "specification": [
+      "6.7-inch OLED Display",
+      "Google Tensor G3",
+      "50MP Camera",
+      "5050mAh Battery"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "P003",
+    "product_title": "OnePlus 12",
+    "product_image": "https://i.ibb.co/5gCtTdp5/Screenshot-2026-03-12-at-10-06-54.png",
+    "category": "Phones",
+    "price": 899,
+    "description": "High-performance smartphone with fast charging.",
+    "specification": [
+      "6.82-inch AMOLED Display",
+      "Snapdragon 8 Gen 3",
+      "50MP Camera",
+      "5400mAh Battery"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "P004",
+    "product_title": "Xiaomi 14 Pro",
+    "product_image": "https://i.ibb.co/tTxzKNgy/Screenshot-2026-03-12-at-10-11-33.png",
+    "category": "Phones",
+    "price": 899,
+    "description": "Premium Android phone with Leica camera system.",
+    "specification": [
+      "6.73-inch AMOLED",
+      "Snapdragon 8 Gen 3",
+      "50MP Triple Camera",
+      "4880mAh Battery"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+
+  {
+    "product_id": "A001",
+    "product_title": "Sony WH-1000XM5 Headphones",
+    "product_image": "https://i.ibb.co/fdKcw4Wg/olivier-collet-DQc-Kjs4-T7l-E-unsplash.jpg",
+    "category": "Accessories",
+    "price": 399,
+    "description": "Industry-leading noise cancelling headphones.",
+    "specification": [
+      "Active Noise Cancelling",
+      "30-hour battery",
+      "Bluetooth 5.2",
+      "Quick Charge"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "A002",
+    "product_title": "Logitech MX Master 3S",
+    "product_image": "https://i.ibb.co/PGWv0fNF/cemrecan-yurtman-JVUqi-Ec2-Svc-unsplash.jpg",
+    "category": "Accessories",
+    "price": 99,
+    "description": "Advanced wireless productivity mouse.",
+    "specification": [
+      "8000 DPI sensor",
+      "USB-C charging",
+      "Bluetooth connectivity",
+      "Ergonomic design"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "A003",
+    "product_title": "Anker PowerCore 20000",
+    "product_image": "https://i.ibb.co/6cG2Tg57/robert-torres-s412-Xgdh-Shc-unsplash.jpg",
+    "category": "Accessories",
+    "price": 59,
+    "description": "High-capacity portable charger.",
+    "specification": [
+      "20000mAh battery",
+      "Fast charging",
+      "USB-C support",
+      "Compact design"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "A004",
+    "product_title": "Apple MagSafe Charger",
+    "product_image": "https://i.ibb.co/JF3f1Qtr/studio-proper-CWWa6f1-EB5g-unsplash.jpg",
+    "category": "Accessories",
+    "price": 49,
+    "description": "Magnetic wireless charger for iPhone.",
+    "specification": [
+      "15W fast charging",
+      "Magnetic alignment",
+      "USB-C cable",
+      "Compact design"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+
+  {
+    "product_id": "S001",
+    "product_title": "Apple Watch Series 9",
+    "product_image": "https://i.ibb.co/rKm8X5p8/omar-al-ghosson-v-Eg-C6s0-JVYg-unsplash.jpg",
+    "category": "Smart Watches",
+    "price": 399,
+    "description": "Advanced smartwatch with health monitoring.",
+    "specification": [
+      "Always-On Retina display",
+      "ECG app",
+      "Blood Oxygen sensor",
+      "GPS"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "S002",
+    "product_title": "Samsung Galaxy Watch 6",
+    "product_image": "https://i.ibb.co/Df8y72hB/daniel-romero-z-U-Cwr-Whm6-E-unsplash.jpg",
+    "category": "Smart Watches",
+    "price": 349,
+    "description": "Powerful smartwatch for Android users.",
+    "specification": [
+      "AMOLED display",
+      "Body composition tracking",
+      "Sleep tracking",
+      "GPS"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "S003",
+    "product_title": "Garmin Venu 3",
+    "product_image": "https://i.ibb.co/4RKX6QF1/Screenshot-2026-03-16-at-11-05-33.png",
+    "category": "Smart Watches",
+    "price": 449,
+    "description": "Fitness-focused smartwatch with long battery.",
+    "specification": [
+      "AMOLED display",
+      "Heart rate monitor",
+      "GPS tracking",
+      "14-day battery"
+    ],
+    "availability": true,
+    "rating": 4.6
+  },
+  {
+    "product_id": "S004",
+    "product_title": "Fitbit Sense 2",
+    "product_image": "https://i.ibb.co/2r99N9n/school-supplies-composition-table.jpg",
+    "category": "Smart Watches",
+    "price": 299,
+    "description": "Health-focused smartwatch with stress tracking.",
+    "specification": [
+      "ECG app",
+      "Stress management",
+      "Sleep tracking",
+      "GPS"
+    ],
+    "availability": true,
+    "rating": 4.5
+  },
+
+  {
+    "product_id": "M001",
+    "product_title": "MacBook Air M2",
+    "product_image": "https://i.ibb.co/ynzWjWQj/overhead-view-coffee-cup-eyeglasses-laptop-pencil-adhesive-notepad-spiral-notepad-against-pink-backd.jpg",
+    "category": "MacBook",
+    "price": 1199,
+    "description": "Thin and light Apple laptop with M2 chip.",
+    "specification": [
+      "13.6-inch Liquid Retina",
+      "Apple M2 chip",
+      "8GB RAM",
+      "512GB SSD"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "M002",
+    "product_title": "MacBook Pro 14 M3",
+    "product_image": "https://i.ibb.co/LD1L2F5Z/modern-office-desk-composition.jpg",
+    "category": "MacBook",
+    "price": 1999,
+    "description": "Powerful laptop for professionals.",
+    "specification": [
+      "14-inch Liquid Retina XDR",
+      "Apple M3 chip",
+      "16GB RAM",
+      "1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "product_id": "M003",
+    "product_title": "MacBook Air M1",
+    "product_image": "https://i.ibb.co/Q79SpNG9/zesan-h-a-OBrlovy29-M-unsplash.jpg",
+    "category": "MacBook",
+    "price": 999,
+    "description": "Affordable Apple laptop with excellent performance.",
+    "specification": [
+      "13.3-inch Retina Display",
+      "Apple M1 chip",
+      "8GB RAM",
+      "256GB SSD"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "M004",
+    "product_title": "MacBook Pro 16 M3 Max",
+    "product_image": "https://i.ibb.co/3mCWP2cH/boliviainteligente-cz5kr6-b-Fk-unsplash.jpg",
+    "category": "MacBook",
+    "price": 3499,
+    "description": "Ultimate performance MacBook for creators.",
+    "specification": [
+      "16-inch Liquid Retina XDR",
+      "M3 Max chip",
+      "32GB RAM",
+      "1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+
+  {
+    "product_id": "I001",
+    "product_title": "iPhone 15 Pro Max",
+    "product_image": "https://i.ibb.co/CKby0Rn9/thiago-japyassu-S0m-he-Hh-QFk-unsplash.jpg",
+    "category": "Iphone",
+    "price": 1299,
+    "description": "Apple’s most advanced smartphone.",
+    "specification": [
+      "6.7-inch Super Retina XDR",
+      "A17 Pro chip",
+      "48MP camera",
+      "Titanium design"
+    ],
+    "availability": true,
+    "rating": 4.9
+  },
+  {
+    "product_id": "I002",
+    "product_title": "iPhone 15",
+    "product_image": "https://i.ibb.co/7NjDkZFb/mockup-free-p-HEt-Qf8-Q5nk-unsplash.jpg",
+    "category": "Iphone",
+    "price": 999,
+    "description": "Powerful and stylish Apple smartphone.",
+    "specification": [
+      "6.1-inch Super Retina XDR",
+      "A16 Bionic",
+      "48MP camera",
+      "Dynamic Island"
+    ],
+    "availability": true,
+    "rating": 4.7
+  },
+  {
+    "product_id": "I003",
+    "product_title": "iPhone 14 Pro",
+    "product_image": "https://i.ibb.co/TDSxYMgs/victor-serban-H-mzalae-XYU-unsplash.jpg",
+    "category": "Iphone",
+    "price": 1099,
+    "description": "Premium iPhone with pro camera system.",
+    "specification": [
+      "6.1-inch Super Retina XDR",
+      "A16 Bionic",
+      "48MP camera",
+      "Always-On display"
+    ],
+    "availability": true,
+    "rating": 4.8
+  },
+  {
+    "product_id": "I004",
+    "product_title": "iPhone 13",
+    "product_image": "https://i.ibb.co/rKm8X5p8/omar-al-ghosson-v-Eg-C6s0-JVYg-unsplash.jpghttps://i.ibb.co/bDpcp2p/shreyas-chaudhari-Zt-H-o-ae-W9-Q-unsplash.jpg",
+    "category": "Iphone",
+    "price": 799,
+    "description": "Reliable and powerful iPhone.",
+    "specification": [
+      "6.1-inch Super Retina XDR",
+      "A15 Bionic",
+      "Dual camera",
+      "Face ID"
+    ],
+    "availability": true,
+    "rating": 4.6
+  }
+]
